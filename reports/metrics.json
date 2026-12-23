@@ -1,0 +1,35 @@
+{
+  "test_rows": 40000,
+  "test_open_share": 0.05645,
+  "concordance": {
+    "kaplan_meier": 0.7758951421818145,
+    "cox": 0.7935158721779317,
+    "lightgbm": 0.7997159063002435
+  },
+  "brier": {
+    "1d": {
+      "kaplan_meier": 0.06736104107693504,
+      "lightgbm": 0.06049980510100398
+    },
+    "7d": {
+      "kaplan_meier": 0.09094194142717912,
+      "lightgbm": 0.08390993085178805
+    },
+    "30d": {
+      "kaplan_meier": 0.058172390180454614,
+      "lightgbm": 0.05480681087360104
+    }
+  },
+  "effect_of_dropping_open_cases": {
+    "with_open_cases": {
+      "p50_days": 0.4839236111111111,
+      "p90_days": 31.026724537037037,
+      "p99_days": null
+    },
+    "closed_only": {
+      "p50_days": 0.36041666666666666,
+      "p90_days": 17.011805555555554,
+      "p99_days": 94.14244212962963
+    }
+  }
+}
